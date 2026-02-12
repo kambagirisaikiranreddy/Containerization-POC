@@ -1,0 +1,7 @@
+
+# .NET build 
+obj/
+bin/
+
+#solution
+*.sln
